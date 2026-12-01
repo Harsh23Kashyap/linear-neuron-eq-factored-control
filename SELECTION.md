@@ -1,6 +1,6 @@
 # Paper selection
 
-Speed-first rule (Harsh, 1 Dec): at most 2 candidates, take the first that passes the feasibility gate. Candidates came from the arXiv author listing for Zdancewic (export.arxiv.org, queried 2026-12-01, 20 most recent entries). No eligibility pre-screen file exists for this professor in the tracker, so nothing was carried over. He did not name or offer a paper.
+Speed-first rule (Harsh, 1 Dec): at most 2 candidates, take the first that passes the feasibility gate. Candidates came from the arXiv author listing for Zdancewic (export.arxiv.org, queried 2026-12-01, 20 most recent entries). No eligibility preliminary review file exists for this professor in the tracker, so nothing was carried over. He did not name or offer a paper.
 
 ## Candidate 1: Compiling to linear neurons
 
