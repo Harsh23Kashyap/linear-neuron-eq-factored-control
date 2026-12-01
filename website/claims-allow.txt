@@ -1,0 +1,7 @@
+# Structural numbers that are not results: the arXiv id and the license version
+2511
+13769
+2511.13769
+4.0
+0
+1

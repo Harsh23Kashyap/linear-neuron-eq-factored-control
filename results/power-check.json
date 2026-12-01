@@ -1,0 +1,51 @@
+{
+ "dev_mean": {
+  "D": 0.9494666666666667,
+  "T": 0.9478666666666666,
+  "I": 0.8387333333333333,
+  "F": 0.9184666666666667
+ },
+ "dev_sd": {
+  "D": 0.005064911976859365,
+  "T": 0.004387862045841185,
+  "I": 0.005326662494783497,
+  "F": 0.013419885742186211
+ },
+ "dev_seeds": 3,
+ "precision_floor": 0.02,
+ "rows": [
+  {
+   "seeds": 3,
+   "se_D_minus_F": 0.0083,
+   "ci95_half_width": 0.0356
+  },
+  {
+   "seeds": 4,
+   "se_D_minus_F": 0.0072,
+   "ci95_half_width": 0.0228
+  },
+  {
+   "seeds": 5,
+   "se_D_minus_F": 0.0064,
+   "ci95_half_width": 0.0178
+  },
+  {
+   "seeds": 6,
+   "se_D_minus_F": 0.0059,
+   "ci95_half_width": 0.0151
+  },
+  {
+   "seeds": 7,
+   "se_D_minus_F": 0.0054,
+   "ci95_half_width": 0.0133
+  },
+  {
+   "seeds": 8,
+   "se_D_minus_F": 0.0051,
+   "ci95_half_width": 0.012
+  }
+ ],
+ "smallest_seeds_clearing_floor": 5,
+ "binomial_se_one_run_5000_pairs": 0.0036,
+ "paper_ordering_gap_D_minus_I_dev": 0.1107
+}

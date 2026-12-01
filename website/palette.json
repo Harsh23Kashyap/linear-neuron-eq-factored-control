@@ -1,0 +1,16 @@
+{"pairs": [
+ {"name": "light ink on sheet", "fg": "#1d2326", "bg": "#f7f6f1", "kind": "text"},
+ {"name": "light muted ink on sheet", "fg": "#4a5458", "bg": "#f7f6f1", "kind": "text"},
+ {"name": "light accent text on sheet", "fg": "#106d74", "bg": "#f7f6f1", "kind": "text"},
+ {"name": "light wire on sheet", "fg": "#6b7579", "bg": "#f7f6f1", "kind": "ui"},
+ {"name": "light ink on panel", "fg": "#1d2326", "bg": "#ffffff", "kind": "text"},
+ {"name": "light muted ink on panel", "fg": "#4a5458", "bg": "#ffffff", "kind": "text"},
+ {"name": "light accent on panel", "fg": "#106d74", "bg": "#ffffff", "kind": "text"},
+ {"name": "dark ink on sheet", "fg": "#e6ebe9", "bg": "#12181a", "kind": "text"},
+ {"name": "dark muted ink on sheet", "fg": "#a9b4b4", "bg": "#12181a", "kind": "text"},
+ {"name": "dark accent text on sheet", "fg": "#5cc4c9", "bg": "#12181a", "kind": "text"},
+ {"name": "dark wire on sheet", "fg": "#7d8a8c", "bg": "#12181a", "kind": "ui"},
+ {"name": "dark ink on panel", "fg": "#e6ebe9", "bg": "#1b2427", "kind": "text"},
+ {"name": "dark muted ink on panel", "fg": "#a9b4b4", "bg": "#1b2427", "kind": "text"},
+ {"name": "dark accent on panel", "fg": "#5cc4c9", "bg": "#1b2427", "kind": "text"}
+]}

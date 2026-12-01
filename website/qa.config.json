@@ -1,0 +1,18 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-compiled-parity-prefs"],
+  "steps": [
+    {"name": "choose the secondary setting", "actions": [{"click": "[data-setting=secondary]"}], "expect": [{"text": ["#result", "lr 1e-3, batch 512: D 0.9607 and F 0.9392; claimed gap D minus F 0.0215"]}]},
+    {"name": "compare T and I", "actions": [{"click": "[data-setting=primary]"}, {"select": ["#model-a", "T"]}, {"select": ["#model-b", "I"]}], "expect": [{"text": ["#result", "T 0.9469 and I 0.8280; claimed gap T minus I 0.1189"]}, {"count": ["#evidence li", 2]}]},
+    {"name": "pair with no claimed gap", "actions": [{"select": ["#model-a", "D"]}, {"select": ["#model-b", "T"]}], "expect": [{"text": ["#pair-note", "No claim states a gap"]}]},
+    {"name": "swap the join", "actions": [{"click": "#swap"}], "expect": [{"text": ["#join-label", "learned head"]}]},
+    {"name": "open methods", "actions": [{"click": "details summary"}], "expect": [{"visible": "details .prose"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"before": [{"click": "[data-setting=primary]"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

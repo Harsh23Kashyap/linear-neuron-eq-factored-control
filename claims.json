@@ -1,0 +1,181 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "At lr 1e-4 and batch 64, over 5 seeds and 5,000 MNIST test pairs, the compiled model D beat the factored control F by 0.0326 in mean test accuracy (D 0.9476, F 0.9150), Welch 95% interval [0.0202, 0.0450].",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-summary.json#/primary/D_minus_F",
+    "results/extension-summary.json#/primary/mean",
+    "results/extension-validation.json#/recomputed/primary_interval"
+   ],
+   "display_values": [
+    "1e-4",
+    "64",
+    "5",
+    "5,000",
+    "0.0326",
+    "0.9476",
+    "0.9150",
+    "95%",
+    "0.0202",
+    "0.0450"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "F recovers R = 0.727 of D's gain over the indirect model I, bootstrap 95% interval [0.660, 0.792], which is the sealed support category.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-summary.json#/primary/R",
+    "results/extension-summary.json#/primary/R_ci95_bootstrap",
+    "results/extension-summary.json#/primary/category"
+   ],
+   "display_values": [
+    "0.727",
+    "95%",
+    "0.660",
+    "0.792"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "The paper's ordering holds: D minus I is 0.1196 and T minus I is 0.1189, both above the 0.05 floor (D 0.9476, T 0.9469, I 0.8280).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-summary.json#/primary/ordering_check",
+    "results/extension-summary.json#/primary/mean"
+   ],
+   "display_values": [
+    "0.1196",
+    "0.1189",
+    "0.05",
+    "0.9476",
+    "0.9469",
+    "0.8280"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "F failed the sealed parity probe in 2 of 5 seeds (0.507 in seed 3 and 0.702 in seed 4, floor 0.90), so R is reported but not read as a factorization share; D passed in 5 of 5 seeds (minimum 0.971).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-summary.json#/primary/probe_min",
+    "results/extension-summary.json#/primary/probe_passed",
+    "results/extension-run-1/final.json#/runs"
+   ],
+   "display_values": [
+    "2",
+    "5",
+    "0.507",
+    "3",
+    "0.702",
+    "4",
+    "0.90",
+    "5",
+    "0.971"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Per-seed McNemar tests of D against F had 176 to 339 discordant pairs, exact p below 0.0001 in 5 of 5 seeds.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-summary.json#/primary/mcnemar_D_vs_F"
+   ],
+   "display_values": [
+    "176",
+    "339",
+    "0.0001",
+    "5"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "At lr 1e-3 and batch 512: D 0.9607, T 0.9604, F 0.9392, I 0.8542; D minus F 0.0215, 95% interval [0.0061, 0.0369]; R 0.798.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-summary.json#/cells/1"
+   ],
+   "display_values": [
+    "1e-3",
+    "512",
+    "0.9607",
+    "0.9604",
+    "0.9392",
+    "0.8542",
+    "0.0215",
+    "95%",
+    "0.0061",
+    "0.0369",
+    "0.798"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "At that cell our accuracies sit above the paper's plotted values (about 0.90 for D and T, about 0.70 for I), which we read as a difference in setup.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension-summary.json#/cells/1/mean",
+    "BASELINE_FIDELITY.md",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "0.90",
+    "0.70"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "A separate validator recomputed every reported value: 35 of 35 checks passed and 8 of 8 planted corruptions were rejected.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension-validation.json#/checks",
+    "results/extension-validation.json#/corruption_tests"
+   ],
+   "display_values": [
+    "35",
+    "35",
+    "8",
+    "8"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "A clean rerun reproduced all 40 of 40 test accuracies, per-pair vectors and probe values exactly, and the category in both cells.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json#/informational"
+   ],
+   "display_values": [
+    "40",
+    "40"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "F keeps D's two digit networks and learns the join with a head of 96 extra weights (114 with biases).",
+   "label": "locally frozen",
+   "evidence": [
+    "PROTOCOL.md",
+    "src/eqtask.py"
+   ],
+   "display_values": [
+    "96",
+    "114"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Model C, the other 14 of 16 grid cells, and the XOR, AND and OR variants are unrun.",
+   "label": "unrun",
+   "evidence": [
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "14",
+    "16"
+   ]
+  }
+ ]
+}

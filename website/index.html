@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Compiled parity check: an independent study of Compiling to linear neurons</title>
+  <meta name="description" content="An independent reproduction and extension of the EQ experiment in Compiling to linear neurons, with a model comparison you can export and check.">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="kicker">Independent study of <cite>Compiling to linear neurons</cite> (Velez-Ginorio, Amin, Kording, Zdancewic), arXiv 2511.13769v1</p>
+  </header>
+  <main id="main">
+    <section class="lead" aria-labelledby="question">
+      <div class="lead-text">
+        <h1 id="question">Does the compiled program help, or is it the split into two digit networks?</h1>
+        <p class="what-paper">The paper compiles a small program, "are these two digits the same parity", into the linear layer that joins two digit networks. On that task, its compiled model D and type-preserving model T learn better than an indirect model I that sees both images at once. We reproduced that ordering and then asked how much of D's lead comes from splitting the input alone.</p>
+        <div class="finding" aria-labelledby="finding-h">
+          <h2 id="finding-h">Our finding at lr 1e-4 and batch 64</h2>
+          <p>Over 5 seeds and the same 5,000 MNIST test pairs, D beat our factored control F by <strong class="value">0.0326</strong> in mean test accuracy (D 0.9476, F 0.9150), Welch 95% interval [0.0202, 0.0450]. F recovers R = 0.727 of D's gain over I (bootstrap 95% interval [0.660, 0.792]).</p>
+          <p class="control"><span class="tag">Control check</span> F failed its parity probe in 2 of 5 seeds (0.507 in seed 3, 0.702 in seed 4, floor 0.90), so R is reported but not read as a pure factorization share.</p>
+        </div>
+        <p class="actions"><a class="button primary" href="#compare">Compare two models in one setting</a></p>
+      </div>
+      <figure class="circuit" aria-labelledby="circuit-cap">
+        <div class="circuit-scroll" role="region" aria-label="Circuit drawing" tabindex="0"><svg viewBox="0 0 360 240" role="img" aria-labelledby="circuit-title circuit-desc" id="circuit-svg">
+          <title id="circuit-title">The EQ pipeline as a circuit</title>
+          <desc id="circuit-desc">Two digit images each enter a digit network. Both networks feed one join block, which is the compiled eq program in model D or a learned head in our control F. The join gives one answer: same parity or not.</desc>
+          <g class="wire" fill="none">
+            <path d="M58 60 H96"/><path d="M58 180 H96"/>
+            <path d="M176 60 H204 V104 H220"/><path d="M176 180 H204 V136 H220"/>
+            <path d="M310 120 H330"/>
+          </g>
+          <g class="node" data-stage="0"><rect x="14" y="38" width="44" height="44" rx="2"/><text x="36" y="66" text-anchor="middle">img a</text></g>
+          <g class="node" data-stage="0"><rect x="14" y="158" width="44" height="44" rx="2"/><text x="36" y="186" text-anchor="middle">img b</text></g>
+          <g class="node" data-stage="1"><rect x="96" y="40" width="80" height="40" rx="2"/><text x="136" y="64" text-anchor="middle">digit net</text></g>
+          <g class="node" data-stage="1"><rect x="96" y="160" width="80" height="40" rx="2"/><text x="136" y="184" text-anchor="middle">digit net</text></g>
+          <g class="node join" data-stage="2"><rect x="220" y="96" width="90" height="48" rx="2"/><text x="265" y="117" text-anchor="middle" id="join-label">compiled eq</text><text x="265" y="134" text-anchor="middle" class="sub" id="join-sub">model D</text></g>
+          <g class="node" data-stage="3"><circle cx="340" cy="120" r="10"/></g>
+        </svg></div>
+        <figcaption id="circuit-cap">
+          <span id="step-text">Two test images enter, one per digit network.</span>
+          <span class="step-controls">
+            <button type="button" id="play">Play</button>
+            <button type="button" id="pause">Pause</button>
+            <button type="button" id="reset">Reset</button>
+            <button type="button" id="swap" aria-pressed="false">Show F's join</button>
+            <span id="playstate" class="muted" role="status">paused</span>
+          </span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results (data.json) could not be loaded, so the comparison below is empty. The text above does not depend on it.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+
+    <section aria-labelledby="paper-h" class="band">
+      <h2 id="paper-h">The paper: compiling a program into linear neurons</h2>
+      <div class="prose">
+        <p>The authors describe a small typed language whose programs compile into the weights of linear neurons. A network can then mix learned nonlinear parts, such as an image classifier, with compiled linear parts that carry a known program, and still train end to end by gradient descent.</p>
+        <p>Their EQ experiment shows two MNIST digit images and asks whether both digits have the same parity. Model D runs each image through its own digit network and joins the two outputs with a fixed linear map compiled from the eq program. Model T keeps the same networks but trains a join that keeps the program's types. Model I is one network that sees both images at once, with about the same number of weights. The paper reports, from a plot rather than a table, that D and T learn the task well and I struggles.</p>
+        <p>The authors released no code, so every model on this page is our own PyTorch reimplementation from the paper's text.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="repro-primary-h" class="band">
+      <h2 id="repro-primary-h">Reproduced at lr 1e-4 and batch 64</h2>
+      <p class="prose">The paper's ordering holds: D minus I is 0.1196 and T minus I is 0.1189, both above the 0.05 floor we set before the run (D 0.9476, T 0.9469, I 0.8280).</p>
+    </section>
+
+    <section aria-labelledby="repro-secondary-h" class="band">
+      <h2 id="repro-secondary-h">At lr 1e-3 and batch 512: reproduction and control</h2>
+      <div class="prose">
+        <p>D 0.9607, T 0.9604, F 0.9392, I 0.8542; D minus F 0.0215, 95% interval [0.0061, 0.0369]; R 0.798. The ordering agrees with the paper.</p>
+        <p>The levels do not. In this setting our accuracies sit above the paper's plotted values (about 0.90 for D and T, about 0.70 for I). We read this as a difference in setup, not a contradiction: details the paper leaves out, such as whether a softmax sits before the join and how pairs are sampled, are our choices and were not varied.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="ext-h" class="band">
+      <h2 id="ext-h">Our extension at lr 1e-4 and batch 64: the factored control F</h2>
+      <div class="prose">
+        <p>F keeps D's two digit networks and learns the join with a head of 96 extra weights (114 with biases). It knows nothing of the eq program. If F matched D, the split into two networks would explain the whole lead; if it matched I, the program would.</p>
+        <p>D beat F by 0.0326 (Welch 95% interval [0.0202, 0.0450], 5 seeds), and F recovers R = 0.727 of D's gain over I. Per-seed McNemar tests of D against F had 176 to 339 discordant pairs, exact p below 0.0001 in 5 of 5 seeds.</p>
+        <p>One limit: F failed the parity probe in 2 of 5 seeds (0.507 and 0.702 against a 0.90 floor), while D passed in 5 of 5 (minimum 0.971). In those seeds F's digit networks did not order their outputs by parity, so the head may have learned the join another way.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="compare" class="band app-band">
+      <h2 id="compare">Compare two models in one setting</h2>
+      <p class="prose muted">Pick a setting and two models. The chart shows all four mean test accuracies for that setting; the evidence lists the claims the values come from. A gap is shown only where a claim states it.</p>
+      <div id="app" hidden></div>
+    </section>
+
+    <section aria-labelledby="more-h" class="band">
+      <h2 id="more-h">Methods, checks and sources</h2>
+      <details>
+        <summary>Methods and limits</summary>
+        <div class="prose">
+          <p>Training: Adam, cross-entropy on the two-value program output, 5 passes over the training pairs, 5 seeds per model, 2 of the paper's 16 learning-rate and batch-size settings. Test: the same 5,000 pairs from the MNIST test split for every run.</p>
+          <p>Limits: one task; the paper's numbers come from a plot; the test pair indices were not saved, so their draw is checked only through its seed and the MNIST file hashes; F is one control design, and a head of another size could recover more or less of the gap.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Evidence and checks</summary>
+        <div class="prose">
+          <p>A separate validator recomputed every reported value from the saved per-pair outcomes: 35 of 35 checks passed and 8 of 8 planted corruptions were rejected. A clean rerun reproduced all 40 of 40 test accuracies, per-pair vectors and probe values exactly, and the category in both settings.</p>
+          <p>The comparison export carries the package version, the sha256 of the data file and the claim ids. <code>python3 website/tools/check_export.py &lt;file&gt;</code> accepts it only if every field matches the bundled data.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Not run</summary>
+        <p class="prose">Model C (the paper omits the encoding it needs), the other 14 of 16 settings, and the XOR, AND and OR variants of the task.</p>
+      </details>
+      <details>
+        <summary>Sources and licenses</summary>
+        <ul class="prose">
+          <li>Velez-Ginorio, Amin, Kording, Zdancewic, <a href="https://arxiv.org/abs/2511.13769">Compiling to linear neurons</a>, arXiv v1, CC BY 4.0.</li>
+          <li>MNIST, Yann LeCun, Corinna Cortes and Christopher Burges, <a href="http://yann.lecun.com/exdb/mnist/">original release</a>; no license stated on the original page.</li>
+          <li>Design review used the Unslop signs list by Damir Sokolovsky, CC BY 4.0.</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Compiling to linear neurons; not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

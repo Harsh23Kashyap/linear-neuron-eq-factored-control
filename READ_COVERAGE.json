@@ -1,0 +1,47 @@
+{
+  "paper": {
+    "title": "Compiling to linear neurons",
+    "version": "arXiv 2511.13769v1",
+    "url": "https://arxiv.org/abs/2511.13769v1",
+    "pdf_sha256": "afbcbdf99c77122ddb8e819250d8dcd50845c1972aa1fcdb0287051f6fcc7227"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "4.2.3 Compiling: soft branching conditional (p. 12)",
+    "4.3 Linking, limits of compiler correctness under learning (p. 14)",
+    "5 Experiments: 5.1 Experiment 1 and 5.2 Experiment 2 in full",
+    "7 Discussion (limitations)",
+    "Appendix C Experiments (XOR, AND and the fourth variant)"
+  ],
+  "pages_total": 43,
+  "pages_read": 17,
+  "pages_skimmed": 26,
+  "pages_read_list": [1, 2, 3, 12, 14, 15, 16, 17, 18, 19, 20, 21, 24, 25, 41, 42, 43],
+  "figures_total": 14,
+  "figures_inspected": [
+    "figures/eq_acc_global.pdf (Experiment 2 EQ dynamics, 16 panels; rendered to PNG and viewed)",
+    "figures/task2.pdf (Experiment 2 task, read via caption and text)"
+  ],
+  "tables_total": 0,
+  "code": {
+    "repo": "none released",
+    "commit": "",
+    "license": "",
+    "files_read": []
+  },
+  "excluded": [
+    {"path": "Sections 2 to 4.2.2 and 4.2.4 (pp. 3-11, 13)", "reason": "language definition and proofs, skimmed; the reproduction needs only the compiled soft-branching rule"},
+    {"path": "6 Related work (pp. 22-24)", "reason": "skimmed, not needed to reproduce"},
+    {"path": "References and Appendix A and B (pp. 26-40)", "reason": "definitions and proofs, skimmed"},
+    {"path": "Experiment 1 PSNR figure and debugging figure", "reason": "not the reproduced result; text read, figures not rendered"}
+  ],
+  "open_questions": [
+    "Are the linked 2-output networks passed through softmax (or any normalization) before the compiled bilinear map, or are raw outputs used? Not stated.",
+    "How are image pairs sampled: balanced between match and mismatch, or uniform over digit pairs? Not stated; chance accuracy in the figure starts near 0.5.",
+    "Exact number of passes through the 30,000 pairs. The figure's step axis implies about 5 (about 2,300 steps at batch 64, about 300 at batch 512); Experiment 1 text says 10.",
+    "Which 4 learning rates and batch sizes: the figure shows lr 1e-5, 1e-4, 1e-3, 1e-2 and bs 64, 128, 256, 512.",
+    "The exact random linear map in model T (He initialization over the tensor product, 4 to 2 gives 8 extra weights): is it trained jointly with the digit networks? Text says it can change during learning."
+  ]
+}

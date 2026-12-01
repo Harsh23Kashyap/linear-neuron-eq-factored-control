@@ -1,0 +1,240 @@
+{"model": "D", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.8866}
+{"model": "D", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.9234}
+{"model": "D", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.9358}
+{"model": "D", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.9414}
+{"model": "D", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.947}
+{"final": {"model": "D", "seed": 0, "lr": 0.0001, "bs": 64, "test_acc": 0.947, "probe": {"f": 0.9721999764442444, "g": 0.9717000126838684}, "seconds": 13.0}}
+{"model": "D", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.8818}
+{"model": "D", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.9266}
+{"model": "D", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.9396}
+{"model": "D", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.9444}
+{"model": "D", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.9478}
+{"final": {"model": "D", "seed": 1, "lr": 0.0001, "bs": 64, "test_acc": 0.9478, "probe": {"f": 0.9725999999791384, "g": 0.9718999993056059}, "seconds": 11.3}}
+{"model": "D", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.8826}
+{"model": "D", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.925}
+{"model": "D", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.9394}
+{"model": "D", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.9444}
+{"model": "D", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.9464}
+{"final": {"model": "D", "seed": 2, "lr": 0.0001, "bs": 64, "test_acc": 0.9464, "probe": {"f": 0.9723000004887581, "g": 0.9729999992996454}, "seconds": 10.5}}
+{"model": "D", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.8876}
+{"model": "D", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.9244}
+{"model": "D", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.9352}
+{"model": "D", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.944}
+{"model": "D", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.9466}
+{"final": {"model": "D", "seed": 3, "lr": 0.0001, "bs": 64, "test_acc": 0.9466, "probe": {"f": 0.9714000225067139, "g": 0.9735000133514404}, "seconds": 10.7}}
+{"model": "D", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.8804}
+{"model": "D", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.918}
+{"model": "D", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.9354}
+{"model": "D", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.9436}
+{"model": "D", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.9502}
+{"final": {"model": "D", "seed": 4, "lr": 0.0001, "bs": 64, "test_acc": 0.9502, "probe": {"f": 0.973800003528595, "g": 0.9735000133514404}, "seconds": 9.9}}
+{"model": "T", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.8752}
+{"model": "T", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.9168}
+{"model": "T", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.9334}
+{"model": "T", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.9422}
+{"model": "T", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.9452}
+{"final": {"model": "T", "seed": 0, "lr": 0.0001, "bs": 64, "test_acc": 0.9452, "probe": {"f": 0.5299999713897705, "g": 0.9710000157356262}, "seconds": 9.5}}
+{"model": "T", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.8766}
+{"model": "T", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.9204}
+{"model": "T", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.9338}
+{"model": "T", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.9436}
+{"model": "T", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.9468}
+{"final": {"model": "T", "seed": 1, "lr": 0.0001, "bs": 64, "test_acc": 0.9468, "probe": {"f": 0.967799998819828, "g": 0.8253999948501587}, "seconds": 9.0}}
+{"model": "T", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.8742}
+{"model": "T", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.9168}
+{"model": "T", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.9354}
+{"model": "T", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.9416}
+{"model": "T", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.9464}
+{"final": {"model": "T", "seed": 2, "lr": 0.0001, "bs": 64, "test_acc": 0.9464, "probe": {"f": 0.684499979019165, "g": 0.9723000004887581}, "seconds": 4.6}}
+{"model": "T", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.8736}
+{"model": "T", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.919}
+{"model": "T", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.9314}
+{"model": "T", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.9416}
+{"model": "T", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.945}
+{"final": {"model": "T", "seed": 3, "lr": 0.0001, "bs": 64, "test_acc": 0.945, "probe": {"f": 0.97079998254776, "g": 0.9723000004887581}, "seconds": 3.3}}
+{"model": "T", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.8856}
+{"model": "T", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.9214}
+{"model": "T", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.9364}
+{"model": "T", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.9458}
+{"model": "T", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.9512}
+{"final": {"model": "T", "seed": 4, "lr": 0.0001, "bs": 64, "test_acc": 0.9512, "probe": {"f": 0.9737999998033047, "g": 0.9751999974250793}, "seconds": 2.7}}
+{"model": "I", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.7438}
+{"model": "I", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.7866}
+{"model": "I", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.8016}
+{"model": "I", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.82}
+{"model": "I", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.8322}
+{"final": {"model": "I", "seed": 0, "lr": 0.0001, "bs": 64, "test_acc": 0.8322, "probe": null, "seconds": 2.0}}
+{"model": "I", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.7482}
+{"model": "I", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.7774}
+{"model": "I", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.7922}
+{"model": "I", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.815}
+{"model": "I", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.822}
+{"final": {"model": "I", "seed": 1, "lr": 0.0001, "bs": 64, "test_acc": 0.822, "probe": null, "seconds": 3.8}}
+{"model": "I", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.7436}
+{"model": "I", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.7746}
+{"model": "I", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.799}
+{"model": "I", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.8076}
+{"model": "I", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.8256}
+{"final": {"model": "I", "seed": 2, "lr": 0.0001, "bs": 64, "test_acc": 0.8256, "probe": null, "seconds": 3.2}}
+{"model": "I", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.749}
+{"model": "I", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.7868}
+{"model": "I", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.8014}
+{"model": "I", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.8088}
+{"model": "I", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.8308}
+{"final": {"model": "I", "seed": 3, "lr": 0.0001, "bs": 64, "test_acc": 0.8308, "probe": null, "seconds": 2.3}}
+{"model": "I", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.7422}
+{"model": "I", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.7826}
+{"model": "I", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.8024}
+{"model": "I", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.8174}
+{"model": "I", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.8296}
+{"final": {"model": "I", "seed": 4, "lr": 0.0001, "bs": 64, "test_acc": 0.8296, "probe": null, "seconds": 2.0}}
+{"model": "F", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.7812}
+{"model": "F", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.8552}
+{"model": "F", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.896}
+{"model": "F", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.9106}
+{"model": "F", "seed": 0, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.9208}
+{"final": {"model": "F", "seed": 0, "lr": 0.0001, "bs": 64, "test_acc": 0.9208, "probe": {"f": 0.9580999985337257, "g": 0.95660001039505}, "seconds": 2.8}}
+{"model": "F", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.7302}
+{"model": "F", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.8226}
+{"model": "F", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.8736}
+{"model": "F", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.8978}
+{"model": "F", "seed": 1, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.9168}
+{"final": {"model": "F", "seed": 1, "lr": 0.0001, "bs": 64, "test_acc": 0.9168, "probe": {"f": 0.9557999968528748, "g": 0.955800000578165}, "seconds": 2.7}}
+{"model": "F", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.6898}
+{"model": "F", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.7816}
+{"model": "F", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.84}
+{"model": "F", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.8794}
+{"model": "F", "seed": 2, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.9026}
+{"final": {"model": "F", "seed": 2, "lr": 0.0001, "bs": 64, "test_acc": 0.9026, "probe": {"f": 0.944100022315979, "g": 0.953099999576807}, "seconds": 2.8}}
+{"model": "F", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.732}
+{"model": "F", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.8546}
+{"model": "F", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.8922}
+{"model": "F", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.9152}
+{"model": "F", "seed": 3, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.9274}
+{"final": {"model": "F", "seed": 3, "lr": 0.0001, "bs": 64, "test_acc": 0.9274, "probe": {"f": 0.5073999762535095, "g": 0.949400007724762}, "seconds": 2.8}}
+{"model": "F", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 1, "step": 469, "test_acc": 0.4986}
+{"model": "F", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 2, "step": 938, "test_acc": 0.743}
+{"model": "F", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 3, "step": 1407, "test_acc": 0.838}
+{"model": "F", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 4, "step": 1876, "test_acc": 0.8774}
+{"model": "F", "seed": 4, "lr": 0.0001, "bs": 64, "pass": 5, "step": 2345, "test_acc": 0.9074}
+{"final": {"model": "F", "seed": 4, "lr": 0.0001, "bs": 64, "test_acc": 0.9074, "probe": {"f": 0.9397000074386597, "g": 0.7019999921321869}, "seconds": 2.7}}
+{"model": "D", "seed": 0, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.908}
+{"model": "D", "seed": 0, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.943}
+{"model": "D", "seed": 0, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.9516}
+{"model": "D", "seed": 0, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.9588}
+{"model": "D", "seed": 0, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.962}
+{"final": {"model": "D", "seed": 0, "lr": 0.001, "bs": 512, "test_acc": 0.962, "probe": {"f": 0.982200026512146, "g": 0.9796000123023987}, "seconds": 0.7}}
+{"model": "D", "seed": 1, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.9118}
+{"model": "D", "seed": 1, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.9422}
+{"model": "D", "seed": 1, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.9528}
+{"model": "D", "seed": 1, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.955}
+{"model": "D", "seed": 1, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.9584}
+{"final": {"model": "D", "seed": 1, "lr": 0.001, "bs": 512, "test_acc": 0.9584, "probe": {"f": 0.9787000007927418, "g": 0.9796999990940094}, "seconds": 0.7}}
+{"model": "D", "seed": 2, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.9076}
+{"model": "D", "seed": 2, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.9368}
+{"model": "D", "seed": 2, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.9536}
+{"model": "D", "seed": 2, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.9542}
+{"model": "D", "seed": 2, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.9584}
+{"final": {"model": "D", "seed": 2, "lr": 0.001, "bs": 512, "test_acc": 0.9584, "probe": {"f": 0.9800000004470348, "g": 0.9791000001132488}, "seconds": 0.7}}
+{"model": "D", "seed": 3, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.9108}
+{"model": "D", "seed": 3, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.9408}
+{"model": "D", "seed": 3, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.9542}
+{"model": "D", "seed": 3, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.9616}
+{"model": "D", "seed": 3, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.9644}
+{"final": {"model": "D", "seed": 3, "lr": 0.001, "bs": 512, "test_acc": 0.9644, "probe": {"f": 0.9804999828338623, "g": 0.9800999760627747}, "seconds": 0.7}}
+{"model": "D", "seed": 4, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.9098}
+{"model": "D", "seed": 4, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.9364}
+{"model": "D", "seed": 4, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.953}
+{"model": "D", "seed": 4, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.9566}
+{"model": "D", "seed": 4, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.9604}
+{"final": {"model": "D", "seed": 4, "lr": 0.001, "bs": 512, "test_acc": 0.9604, "probe": {"f": 0.98089998960495, "g": 0.9799000024795532}, "seconds": 0.7}}
+{"model": "T", "seed": 0, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.8996}
+{"model": "T", "seed": 0, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.9376}
+{"model": "T", "seed": 0, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.9482}
+{"model": "T", "seed": 0, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.9568}
+{"model": "T", "seed": 0, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.9578}
+{"final": {"model": "T", "seed": 0, "lr": 0.001, "bs": 512, "test_acc": 0.9578, "probe": {"f": 0.5103999972343445, "g": 0.9797999858856201}, "seconds": 0.7}}
+{"model": "T", "seed": 1, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.8966}
+{"model": "T", "seed": 1, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.94}
+{"model": "T", "seed": 1, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.949}
+{"model": "T", "seed": 1, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.9582}
+{"model": "T", "seed": 1, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.9614}
+{"final": {"model": "T", "seed": 1, "lr": 0.001, "bs": 512, "test_acc": 0.9614, "probe": {"f": 0.978099999949336, "g": 0.8080999851226807}, "seconds": 0.7}}
+{"model": "T", "seed": 2, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.9038}
+{"model": "T", "seed": 2, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.9344}
+{"model": "T", "seed": 2, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.9504}
+{"model": "T", "seed": 2, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.955}
+{"model": "T", "seed": 2, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.958}
+{"final": {"model": "T", "seed": 2, "lr": 0.001, "bs": 512, "test_acc": 0.958, "probe": {"f": 0.6822999715805054, "g": 0.978099999949336}, "seconds": 0.7}}
+{"model": "T", "seed": 3, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.8978}
+{"model": "T", "seed": 3, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.9372}
+{"model": "T", "seed": 3, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.953}
+{"model": "T", "seed": 3, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.9576}
+{"model": "T", "seed": 3, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.9626}
+{"final": {"model": "T", "seed": 3, "lr": 0.001, "bs": 512, "test_acc": 0.9626, "probe": {"f": 0.9790999889373779, "g": 0.9798000007867813}, "seconds": 0.7}}
+{"model": "T", "seed": 4, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.9178}
+{"model": "T", "seed": 4, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.9372}
+{"model": "T", "seed": 4, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.9518}
+{"model": "T", "seed": 4, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.9594}
+{"model": "T", "seed": 4, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.962}
+{"final": {"model": "T", "seed": 4, "lr": 0.001, "bs": 512, "test_acc": 0.962, "probe": {"f": 0.9810000006109476, "g": 0.9807000160217285}, "seconds": 0.7}}
+{"model": "I", "seed": 0, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.7252}
+{"model": "I", "seed": 0, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.7904}
+{"model": "I", "seed": 0, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.8176}
+{"model": "I", "seed": 0, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.823}
+{"model": "I", "seed": 0, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.8414}
+{"final": {"model": "I", "seed": 0, "lr": 0.001, "bs": 512, "test_acc": 0.8414, "probe": null, "seconds": 0.5}}
+{"model": "I", "seed": 1, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.7342}
+{"model": "I", "seed": 1, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.788}
+{"model": "I", "seed": 1, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.8164}
+{"model": "I", "seed": 1, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.8342}
+{"model": "I", "seed": 1, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.8472}
+{"final": {"model": "I", "seed": 1, "lr": 0.001, "bs": 512, "test_acc": 0.8472, "probe": null, "seconds": 0.6}}
+{"model": "I", "seed": 2, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.7378}
+{"model": "I", "seed": 2, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.7924}
+{"model": "I", "seed": 2, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.809}
+{"model": "I", "seed": 2, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.8368}
+{"model": "I", "seed": 2, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.8456}
+{"final": {"model": "I", "seed": 2, "lr": 0.001, "bs": 512, "test_acc": 0.8456, "probe": null, "seconds": 0.5}}
+{"model": "I", "seed": 3, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.7626}
+{"model": "I", "seed": 3, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.8086}
+{"model": "I", "seed": 3, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.832}
+{"model": "I", "seed": 3, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.8512}
+{"model": "I", "seed": 3, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.867}
+{"final": {"model": "I", "seed": 3, "lr": 0.001, "bs": 512, "test_acc": 0.867, "probe": null, "seconds": 0.6}}
+{"model": "I", "seed": 4, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.7708}
+{"model": "I", "seed": 4, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.8072}
+{"model": "I", "seed": 4, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.8354}
+{"model": "I", "seed": 4, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.853}
+{"model": "I", "seed": 4, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.8696}
+{"final": {"model": "I", "seed": 4, "lr": 0.001, "bs": 512, "test_acc": 0.8696, "probe": null, "seconds": 0.5}}
+{"model": "F", "seed": 0, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.8088}
+{"model": "F", "seed": 0, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.8966}
+{"model": "F", "seed": 0, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.9264}
+{"model": "F", "seed": 0, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.9402}
+{"model": "F", "seed": 0, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.9504}
+{"final": {"model": "F", "seed": 0, "lr": 0.001, "bs": 512, "test_acc": 0.9504, "probe": {"f": 0.9118999987840652, "g": 0.9682999849319458}, "seconds": 0.8}}
+{"model": "F", "seed": 1, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.5432}
+{"model": "F", "seed": 1, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.8006}
+{"model": "F", "seed": 1, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.8924}
+{"model": "F", "seed": 1, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.9198}
+{"model": "F", "seed": 1, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.944}
+{"final": {"model": "F", "seed": 1, "lr": 0.001, "bs": 512, "test_acc": 0.944, "probe": {"f": 0.9671999998390675, "g": 0.9639999866485596}, "seconds": 0.8}}
+{"model": "F", "seed": 2, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.6152}
+{"model": "F", "seed": 2, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.786}
+{"model": "F", "seed": 2, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.8534}
+{"model": "F", "seed": 2, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.8916}
+{"model": "F", "seed": 2, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.9236}
+{"final": {"model": "F", "seed": 2, "lr": 0.001, "bs": 512, "test_acc": 0.9236, "probe": {"f": 0.954800009727478, "g": 0.9543999992311001}, "seconds": 0.7}}
+{"model": "F", "seed": 3, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.6168}
+{"model": "F", "seed": 3, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.8762}
+{"model": "F", "seed": 3, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.9238}
+{"model": "F", "seed": 3, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.9416}
+{"model": "F", "seed": 3, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.9498}
+{"final": {"model": "F", "seed": 3, "lr": 0.001, "bs": 512, "test_acc": 0.9498, "probe": {"f": 0.5073999762535095, "g": 0.9516000151634216}, "seconds": 0.7}}
+{"model": "F", "seed": 4, "lr": 0.001, "bs": 512, "pass": 1, "step": 59, "test_acc": 0.4942}
+{"model": "F", "seed": 4, "lr": 0.001, "bs": 512, "pass": 2, "step": 118, "test_acc": 0.7544}
+{"model": "F", "seed": 4, "lr": 0.001, "bs": 512, "pass": 3, "step": 177, "test_acc": 0.8552}
+{"model": "F", "seed": 4, "lr": 0.001, "bs": 512, "pass": 4, "step": 236, "test_acc": 0.9142}
+{"model": "F", "seed": 4, "lr": 0.001, "bs": 512, "pass": 5, "step": 295, "test_acc": 0.9282}
+{"final": {"model": "F", "seed": 4, "lr": 0.001, "bs": 512, "test_acc": 0.9282, "probe": {"f": 0.9549000263214111, "g": 0.7465999722480774}, "seconds": 0.7}}

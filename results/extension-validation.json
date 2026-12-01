@@ -1,0 +1,316 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension-run-1/final.json": "71afe6235291ebd0dc9ae700a755d99076c869010852edf5d5329829fd7742cf",
+  "results/extension-run-1/per_pair.npz": "b6e7cf224044d020c991061bfabbe574ffb5380df77159be35aa5595375529a5",
+  "results/extension-run-1/progress.jsonl": "513d389141697a76a5ad4651088d96b7f8aa677bf1e3f35a194807a8ae708152",
+  "results/extension-summary.json": "0d147203eb7df2902b8746a799a5228bfde53d40ea91444954f1ae1e4505274c"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "header",
+   "ok": true,
+   "detail": "seed 2026, passes 5"
+  },
+  {
+   "name": "run membership",
+   "ok": true,
+   "detail": "40 runs, 40 distinct, expected 40"
+  },
+  {
+   "name": "per_pair key set",
+   "ok": true,
+   "detail": "40 keys of 40"
+  },
+  {
+   "name": "per_pair shape and values",
+   "ok": true,
+   "detail": "5000 binary entries each"
+  },
+  {
+   "name": "summary n_test_pairs",
+   "ok": true,
+   "detail": "5000"
+  },
+  {
+   "name": "test_acc equals per-pair mean",
+   "ok": true,
+   "detail": "0 of 40 mismatched"
+  },
+  {
+   "name": "progress.jsonl last pass matches final",
+   "ok": true,
+   "detail": "0 of 40 runs differ"
+  },
+  {
+   "name": "lr0.0001_bs64 cell identity",
+   "ok": true,
+   "detail": "0.0001, 64"
+  },
+  {
+   "name": "lr0.0001_bs64 per-seed accuracies",
+   "ok": true,
+   "detail": "summary lists in seed order 0 to 4"
+  },
+  {
+   "name": "lr0.0001_bs64 means",
+   "ok": true,
+   "detail": "{\"D\": 0.9476000000000001, \"T\": 0.9469200000000001, \"I\": 0.82804, \"F\": 0.9149999999999998}"
+  },
+  {
+   "name": "lr0.0001_bs64 sds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lr0.0001_bs64 D_minus_F Welch",
+   "ok": true,
+   "detail": "diff 0.0326 [0.0202, 0.0450], df 4.191, t 2.7273"
+  },
+  {
+   "name": "lr0.0001_bs64 T_minus_F Welch",
+   "ok": true,
+   "detail": "diff 0.0319 [0.0196, 0.0442], df 4.500, t 2.6589"
+  },
+  {
+   "name": "lr0.0001_bs64 R",
+   "ok": true,
+   "detail": "0.7273"
+  },
+  {
+   "name": "lr0.0001_bs64 category",
+   "ok": true,
+   "detail": "support"
+  },
+  {
+   "name": "lr0.0001_bs64 ordering check",
+   "ok": true,
+   "detail": "0.1196, 0.1189"
+  },
+  {
+   "name": "lr0.0001_bs64 probe min and pass",
+   "ok": true,
+   "detail": "D 0.9714, F 0.5074, floor 0.9"
+  },
+  {
+   "name": "lr0.0001_bs64 McNemar D vs F",
+   "ok": true,
+   "detail": "counts and exact p for 5 seeds"
+  },
+  {
+   "name": "lr0.0001_bs64 R bootstrap interval",
+   "ok": true,
+   "detail": "[0.6601, 0.7925]"
+  },
+  {
+   "name": "lr0.001_bs512 cell identity",
+   "ok": true,
+   "detail": "0.001, 512"
+  },
+  {
+   "name": "lr0.001_bs512 per-seed accuracies",
+   "ok": true,
+   "detail": "summary lists in seed order 0 to 4"
+  },
+  {
+   "name": "lr0.001_bs512 means",
+   "ok": true,
+   "detail": "{\"D\": 0.96072, \"T\": 0.96036, \"I\": 0.85416, \"F\": 0.9392000000000001}"
+  },
+  {
+   "name": "lr0.001_bs512 sds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "lr0.001_bs512 D_minus_F Welch",
+   "ok": true,
+   "detail": "diff 0.0215 [0.0061, 0.0369], df 4.333, t 2.6943"
+  },
+  {
+   "name": "lr0.001_bs512 T_minus_F Welch",
+   "ok": true,
+   "detail": "diff 0.0212 [0.0058, 0.0366], df 4.267, t 2.7092"
+  },
+  {
+   "name": "lr0.001_bs512 R",
+   "ok": true,
+   "detail": "0.7980"
+  },
+  {
+   "name": "lr0.001_bs512 category",
+   "ok": true,
+   "detail": "support"
+  },
+  {
+   "name": "lr0.001_bs512 ordering check",
+   "ok": true,
+   "detail": "0.1066, 0.1062"
+  },
+  {
+   "name": "lr0.001_bs512 probe min and pass",
+   "ok": true,
+   "detail": "D 0.9787, F 0.5074, floor 0.9"
+  },
+  {
+   "name": "lr0.001_bs512 McNemar D vs F",
+   "ok": true,
+   "detail": "counts and exact p for 5 seeds"
+  },
+  {
+   "name": "lr0.001_bs512 R bootstrap interval",
+   "ok": true,
+   "detail": "[0.6968, 0.8902]"
+  },
+  {
+   "name": "primary is the lr 1e-4 bs 64 cell",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seal hashes (freeze.json)",
+   "ok": true,
+   "detail": "8 of 8 files match"
+  },
+  {
+   "name": "MNIST hashes (FEASIBILITY.md)",
+   "ok": true,
+   "detail": "4 of 4 match; test cohort drawn from t10k files only"
+  },
+  {
+   "name": "receipt present",
+   "ok": true,
+   "detail": "results/receipts/extension-run-1.json.gz"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap F seeds 0 and 3 in the summary",
+   "rejected": true,
+   "failed_checks": [
+    "lr0.0001_bs64 per-seed accuracies"
+   ]
+  },
+  {
+   "name": "reorder: shift D seed 0 per-pair vector by 7 positions",
+   "rejected": true,
+   "failed_checks": [
+    "lr0.0001_bs64 McNemar D vs F"
+   ]
+  },
+  {
+   "name": "score change: D seed 0 test_acc plus 0.001",
+   "rejected": true,
+   "failed_checks": [
+    "test_acc equals per-pair mean",
+    "progress.jsonl last pass matches final",
+    "lr0.0001_bs64 per-seed accuracies",
+    "lr0.0001_bs64 means",
+    "lr0.0001_bs64 sds",
+    "lr0.0001_bs64 D_minus_F Welch",
+    "lr0.0001_bs64 R",
+    "lr0.0001_bs64 ordering check"
+   ]
+  },
+  {
+   "name": "score change: reported R plus 0.01",
+   "rejected": true,
+   "failed_checks": [
+    "lr0.0001_bs64 R"
+   ]
+  },
+  {
+   "name": "membership change: drop F seed 3 at the primary cell",
+   "rejected": true,
+   "failed_checks": [
+    "run membership",
+    "lr0.0001_bs64 cell complete"
+   ]
+  },
+  {
+   "name": "membership change: relabel I seed 4 as seed 5",
+   "rejected": true,
+   "failed_checks": [
+    "run membership",
+    "progress.jsonl last pass matches final",
+    "lr0.0001_bs64 cell complete"
+   ]
+  },
+  {
+   "name": "label flip: one per-pair outcome of F seed 2",
+   "rejected": true,
+   "failed_checks": [
+    "test_acc equals per-pair mean",
+    "lr0.0001_bs64 McNemar D vs F"
+   ]
+  },
+  {
+   "name": "label flip: swap model labels D and F for seed 0",
+   "rejected": true,
+   "failed_checks": [
+    "test_acc equals per-pair mean",
+    "progress.jsonl last pass matches final",
+    "lr0.0001_bs64 per-seed accuracies",
+    "lr0.0001_bs64 means",
+    "lr0.0001_bs64 sds",
+    "lr0.0001_bs64 D_minus_F Welch",
+    "lr0.0001_bs64 T_minus_F Welch",
+    "lr0.0001_bs64 R",
+    "lr0.0001_bs64 category",
+    "lr0.0001_bs64 ordering check",
+    "lr0.0001_bs64 probe min and pass"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.032600000000000295,
+  "primary_interval": [
+   0.02022523143984644,
+   0.04497476856015415
+  ],
+  "R": 0.7273335563733668,
+  "category": "support",
+  "cells": {
+   "lr0.0001_bs64": {
+    "mean": {
+     "D": 0.9476000000000001,
+     "T": 0.9469200000000001,
+     "I": 0.82804,
+     "F": 0.9149999999999998
+    },
+    "D_minus_F": {
+     "diff": 0.032600000000000295,
+     "se": 0.004537400136642132,
+     "df": 4.190860011036531,
+     "t975": 2.7272817444995505,
+     "lo": 0.02022523143984644,
+     "hi": 0.04497476856015415
+    },
+    "R": 0.7273335563733668,
+    "category": "support"
+   },
+   "lr0.001_bs512": {
+    "mean": {
+     "D": 0.96072,
+     "T": 0.96036,
+     "I": 0.85416,
+     "F": 0.9392000000000001
+    },
+    "D_minus_F": {
+     "diff": 0.021519999999999873,
+     "se": 0.005706347343090848,
+     "df": 4.332730173667464,
+     "t975": 2.69434505895176,
+     "lo": 0.006145131231480543,
+     "hi": 0.036894868768519204
+    },
+    "R": 0.7980480480480492,
+    "category": "support"
+   }
+  }
+ },
+ "not_checked": [
+  "test pair indices are not saved, so the 5,000-pair draw and its disjointness from the train split are checked only through the seed, the count and the t10k file hashes"
+ ]
+}
