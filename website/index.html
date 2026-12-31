@@ -3,7 +3,6 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
   <meta name="color-scheme" content="light dark">
   <title>Compiled parity check: an independent study of Compiling to linear neurons</title>
   <meta name="description" content="An independent reproduction and extension of the EQ experiment in Compiling to linear neurons, with a model comparison you can export and check.">
@@ -16,10 +15,10 @@
   <main id="main">
     <section class="lead" aria-labelledby="question">
       <div class="lead-text">
-        <h1 id="question">Does the compiled program help, or is it the split into two digit networks?</h1>
+        <h1 id="question">How much does the compiled program help classify digit pairs?</h1>
         <p class="what-paper">The paper compiles a small program, "are these two digits the same parity", into the linear layer that joins two digit networks. On that task, its compiled model D and type-preserving model T learn better than an indirect model I that sees both images at once. We reproduced that ordering and then asked how much of D's lead comes from splitting the input alone.</p>
-        <div class="finding" aria-labelledby="finding-h">
-          <h2 id="finding-h">Our finding at lr 1e-4 and batch 64</h2>
+        <div class="finding" role="group" aria-labelledby="finding-h">
+          <h2 id="finding-h">Accuracy on 5,000 MNIST digit pairs</h2>
           <p>Over 5 seeds and the same 5,000 MNIST test pairs, D beat our factored control F by <strong class="value">0.0326</strong> in mean test accuracy (D 0.9476, F 0.9150), Welch 95% interval [0.0202, 0.0450]. F recovers R = 0.727 of D's gain over I (bootstrap 95% interval [0.660, 0.792]).</p>
           <p class="control"><span class="tag">Control check</span> F failed its parity probe in 2 of 5 seeds (0.507 in seed 3, 0.702 in seed 4, floor 0.90), so R is reported but not read as a pure factorization share.</p>
         </div>
@@ -56,7 +55,7 @@
 
     <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
     <div id="error" hidden>
-      <p>The saved results (data.json) could not be loaded, so the comparison below is empty. The text above does not depend on it.</p>
+      <p>The saved results could not load. Check your connection and try again.</p>
       <button id="retry" type="button">Retry</button>
     </div>
 

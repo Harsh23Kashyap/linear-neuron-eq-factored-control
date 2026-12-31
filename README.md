@@ -2,6 +2,9 @@
 
 This is a reimplementation of Experiment 2 of "Compiling to linear neurons" (Velez-Ginorio, Amin, Kording and Zdancewic, arXiv 2511.13769v1, CC BY 4.0), plus one new control and a small web application that shows the results.
 
+- [Live study and interactive explorer](https://harsh23kashyap.github.io/linear-neuron-eq-factored-control/)
+- [GitHub repository](https://github.com/Harsh23Kashyap/linear-neuron-eq-factored-control)
+
 ## Question
 
 The paper compiles a small program (eq: do two digits have the same parity) into linear neurons and links it to two MNIST digit networks (model D). D beats an indirect model I that learns the whole task from pixels. How much of that lead comes from splitting the input into two per-digit networks, and how much from the compiled program itself?
@@ -55,4 +58,4 @@ One task and 2 of 16 settings; 5 seeds per model; the paper's numbers are read o
 
 Our code: MIT (LICENSE). Paper: CC BY 4.0. MNIST: no license stated on its original page. See DATA_AND_LICENSES.md and THIRD_PARTY_NOTICES.md.
 
-This is an independent study written with AI assistance. It is not affiliated with or endorsed by the paper's authors or their institutions.
+This is an independent study. It is not affiliated with or endorsed by the paper's authors or their institutions.
