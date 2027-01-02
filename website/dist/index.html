@@ -17,14 +17,17 @@
   <main id="main">
     <section class="lead" aria-labelledby="question">
       <div class="lead-text">
-        <h1 id="question">Does a compiled parity check help a network classify digit pairs?</h1>
-        <p class="what-paper">The paper compiles a small program, "are these two digits the same parity", into the linear layer that joins two digit networks. On that task, its compiled model D and type-preserving model T learn better than an indirect model I that sees both images at once. We checked that ordering, then tested a separate control with one network per digit.</p>
+        <h1 id="question">Does a compiled parity check improve digit-pair accuracy?</h1>
+        <p>On <strong>5,000 MNIST test pairs</strong>, the model with a compiled parity check reached <strong>94.76% accuracy</strong>, versus <strong>91.50%</strong> for a model with the same two digit networks and a learned prediction head.</p>
+        <p class="actions"><a class="button primary" href="#compare">Compare models on a saved setting</a></p>
+        <details>
+          <summary>See the interval and where the control fell short</summary>
         <div class="finding" role="group" aria-labelledby="finding-h">
           <h2 id="finding-h">Accuracy on 5,000 MNIST digit pairs</h2>
           <p>Over 5 seeds and the same 5,000 MNIST test pairs, D beat our factored control F by <strong class="value">0.0326</strong> in mean test accuracy (D 0.9476, F 0.9150), Welch 95% interval [0.0202, 0.0450]. F recovers R = 0.727 of D's gain over I (bootstrap 95% interval [0.660, 0.792]).</p>
           <p class="control"><span class="tag">Control check</span> F failed its parity probe in 2 of 5 seeds (0.507 in seed 3, 0.702 in seed 4, floor 0.90), so the recovery estimate combines the effect of splitting the input with the control’s other limitations.</p>
         </div>
-        <p class="actions"><a class="button primary" href="#compare">Compare two models in one setting</a></p>
+        </details>
       </div>
       <figure class="circuit" aria-labelledby="circuit-cap">
         <div class="circuit-scroll" role="region" aria-label="Circuit drawing" tabindex="0"><svg viewBox="0 0 360 240" role="img" aria-labelledby="circuit-title circuit-desc" id="circuit-svg">
@@ -93,7 +96,7 @@
     </section>
 
     <section aria-labelledby="compare" class="band app-band">
-      <h2 id="compare">Compare two models in one setting</h2>
+      <h2 id="compare" tabindex="-1">Compare two models in one setting</h2>
       <p class="prose muted">Pick a setting and two models. The chart shows all four mean test accuracies for that setting; the evidence lists the claims the values come from. A gap is shown only where a claim states it.</p>
       <div id="app" hidden></div>
     </section>
